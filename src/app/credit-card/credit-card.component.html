@@ -1,0 +1,12 @@
+<div class="credit-container">
+  <div class="credit-header">
+    <span class="title">{{ title }}</span>
+    <span class="icon">{{ icon }}</span>
+  </div>
+  <div class="cards-grid">
+    <div *ngFor="let card of cards" class="card-item" (click)="selectCard(card.name)">
+      <img [src]="card.avatar" [alt]="card.name" class="avatar">
+      <span>{{ card.name }}</span>
+    </div>
+  </div>
+</div>

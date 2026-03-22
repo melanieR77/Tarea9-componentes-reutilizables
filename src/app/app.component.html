@@ -1,0 +1,10 @@
+<div class="dashboard">
+  <app-stat-card *ngFor="let stat of stats" [value]="stat.value" [label]="stat.label" [isProgress]="stat.isProgress"></app-stat-card>
+  <app-credit-card 
+    title="Credit Card" 
+    icon="💳" 
+    [cards]="creditCards" 
+    (cardSelected)="onCardSelected($event)">
+  </app-credit-card>
+  <app-stat-card value="L.2.80" label="Disponible" [progress]="75" [isProgress]="true"></app-stat-card>
+</div>

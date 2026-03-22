@@ -1,0 +1,29 @@
+.credit-container {
+  background: #f8f9fa;
+  border-radius: 12px;
+  padding: 20px;
+  .credit-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+    .title { font-weight: bold; font-size: 16px; }
+    .icon { font-size: 20px; }
+  }
+  .cards-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+    .card-item {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 10px;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: background 0.2s;
+      &:hover { background: #e9ecef; }
+      .avatar { width: 40px; height: 40px; border-radius: 50%; margin-bottom: 5px; }
+    }
+  }
+}

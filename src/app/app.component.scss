@@ -1,0 +1,20 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  padding: 20px;
+  max-width: 800px;
+  margin: 0 auto;
+
+  > app-stat-card:nth-child(-n+3) {
+    grid-column: span 1;
+  }
+
+  app-credit-card {
+    grid-column: span 3;
+  }
+
+  > app-stat-card:last-child {
+    grid-column: span 3;
+  }
+}
